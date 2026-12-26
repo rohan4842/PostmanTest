@@ -1,14 +1,14 @@
 {
   "name": "postmantest",
   "version": "1.0.0",
-  "description": "postman test for json placeholder",
+  "description": "API tests for the JSONPlaceholder REST API using Postman collections and Newman",
+  "scripts": {
+    "test": "newman run jsonplaceholder.postman_collection.json -e TestEnv.postman_environment.json",
+    "test:report": "newman run jsonplaceholder.postman_collection.json -e TestEnv.postman_environment.json -r cli,junit --reporter-junit-export reports/report.xml"
+  },
   "dependencies": {
     "newman": "^5.2.0"
   },
-  "devDependencies": {},
-  "scripts": {
-    "api-jsonplaceholder-QA": "newman run "D:\Postman Test\jsonplaceholder.postman_collection.json""
-  },
-  "author": "",
-
+  "author": "Rohan Karambalkar",
+  "license": "ISC"
 }
